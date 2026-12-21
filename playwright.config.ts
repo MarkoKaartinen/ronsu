@@ -5,7 +5,7 @@ export default defineConfig({
   timeout: 60_000,
   use: { baseURL: 'http://localhost:4173', locale: 'en-US', viewport: { width: 420, height: 800 } },
   webServer: {
-    command: 'python3 -m http.server 4173 -d public',
+    command: 'vite preview --outDir public --port 4173 --strictPort',
     url: 'http://localhost:4173',
     reuseExistingServer: true,
   },
