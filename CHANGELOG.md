@@ -2,6 +2,7 @@
 
 * Catppuccin themes: Latte as a light theme and Frappé, Macchiato and Mocha as dark themes
 * Update the dependencies (Lucide, Playwright, Vite, DOMPurify and the TypeScript config) and the browser test image of the CI to Playwright 1.65.1
+* Update the npm packages (Svelte, Vite, Vitest, Playwright, DOMPurify, Lucide and the fonts) and `actions/setup-node` in the CI
 * Fix a browser test of the keyboard shortcuts that sometimes failed on a slow machine; the boost, favorite and bookmark buttons say `aria-busy` while their request is on its way
 
 ### 0.3.3: 2026-11-08
