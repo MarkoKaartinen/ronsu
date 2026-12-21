@@ -1,4 +1,4 @@
-### Unreleased
+### 0.3.4: 2026-12-21
 
 * Catppuccin themes: Latte as a light theme and Frappé, Macchiato and Mocha as dark themes
 * Update the dependencies (Lucide, Playwright, Vite, DOMPurify and the TypeScript config) and the browser test image of the CI to Playwright 1.65.1
